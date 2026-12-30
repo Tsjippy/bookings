@@ -4,6 +4,7 @@
 ### Added
 
 ### Changed
+- js bump
 
 ### Fixed
 
