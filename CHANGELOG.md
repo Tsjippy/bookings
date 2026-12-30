@@ -4,11 +4,16 @@
 ### Added
 
 ### Changed
-- js bump
 
 ### Fixed
 
 ### Updated
+
+## [11.0.6] - 2026-12-30
+
+
+### Changed
+- js bump
 
 ## [11.0.5] - 2026-12-30
 
