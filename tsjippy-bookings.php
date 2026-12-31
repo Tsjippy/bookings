@@ -5,7 +5,7 @@ namespace TSJIPPY\BOOKINGS;
 /**
  * Plugin Name:          Tsjippy Bookings
  * Description:          This plugin adds the possibility to book something via a form. It will display a calendar showing available dates
- * Version:              11.0.7
+ * Version:              11.0.8
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
