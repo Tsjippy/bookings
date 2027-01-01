@@ -478,7 +478,7 @@ function alterQuery($params, $userId, $instance)
             !in_array("S.id=%d", $params['where']) &&
             !in_array("submission_id = %d", $params['where'])
         ) {
-            $params['where'][] .= "S.id IN(SELECT submission_id FROM %i WHERE end_date >= %s ORDER BY 'start_date')";
+            $params['where'][]  = "S.id IN(SELECT submission_id FROM %i WHERE end_date >= %s ORDER BY 'start_date')";
             $params['values'][] = $bookings->tableName;
             $params['values'][] = gmdate('Y-m-d');
         }
